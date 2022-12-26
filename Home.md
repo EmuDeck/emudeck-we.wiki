@@ -1,1 +1,1 @@
-Welcome to the emudeck-we wiki!
+[Prerequisites](https://github.com/EmuDeck/emudeck-we/wiki/Prerequisites)
