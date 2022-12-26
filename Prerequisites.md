@@ -3,7 +3,7 @@
 - [Winrar](https://www.winrar.com/) so we can decompress all your emulators.
 
 ## Windows add ons
-Some Emulators need Microsoft Visual C++ 2022 redistributables to work, EmuDeck will prompt you to install.
+Some Emulators need Microsoft Visual C++ 2022 redistributables to work, EmuDeck will prompt you to install them.
 
 ## Steam Input Controller Desktop mode
 You need to disable the Steam Input profile for desktop mode, or your controller might not work properly, this wont affect any of your games, it will only disable your ability to control your mouse cursor using your controller.
