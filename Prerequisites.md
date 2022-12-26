@@ -1,5 +1,5 @@
 ## Windows Apps 
-- Steam, EmuDeck works using Steam as his backbone so you need to have Steam instaled.
+- [Steam](https://store.steampowered.com/about/), EmuDeck works using Steam as his backbone so you need to have Steam instaled.
 - [Winrar](https://www.winrar.com/) so we can decompress all your emulators.
 
 ## Windows add ons
