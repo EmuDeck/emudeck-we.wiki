@@ -1,21 +1,15 @@
 ## Windows Apps 
 - [Steam](https://store.steampowered.com/about/), EmuDeck works using Steam as his backbone so you need to have Steam installed and running to use EmuDeck.
 
-We will also install 7zip and GIT so we can install the Emulators and update EmuDeck
+- 7zip, EmuDeck will install it for you
 
-## Steam Input Controller Desktop mode
-You need to activate the Gamepad Steam Input profile for desktop mode, or your controller might not work properly on some Emulators.
+- GIT, we will also install it for you when you first launch EmuDeck.
 
-1 - Go to Steam -> Settings
 
-<img width="203" alt="1" src="https://user-images.githubusercontent.com/6368050/209564631-f30806e5-95a7-44a3-91a6-2acf11dc9277.png">
+## Control configurations
+All the emulators are configured so you can use them out of the box. No need to configure anything. If some emulator doesn't work, make sure you are launching your games or Emulators using Steam. EmuDeck needs Steam Input to work seamlessly with any controller you might use.
 
-2 - Select Controller on the left, and then Desktop Configuration
+### Ally special configuration.
+Follow this steps for your Ally:
 
-<img width="732" alt="2" src="https://user-images.githubusercontent.com/6368050/209564637-f3a66eee-cc35-4079-b2de-ada5bc8cb978.png">
-
-3 - In the next screen click on "BROWSE CONFIGS", then Templates and then select Gamepad, it should look like this:
-
-<img width="1087" alt="3" src="https://user-images.githubusercontent.com/6368050/209580601-3420d682-492c-4327-8747-cc19e4de1bc7.png">
-
-Adn That's it, now you can install EmuDeck WE
+<img src="https://c10.patreonusercontent.com/4/patreon-media/p/post/84635205/968f05dbc5fb4f00a9b0821ab41ec46c/eyJ3Ijo2MjB9/1.png?token-time=1688169600&token-hash=88Hilf6SqVWkrCQSHz0Mi0U1IvnAKhPXlStyqzCFFPk%3D" alt="ROG Ally"/>
