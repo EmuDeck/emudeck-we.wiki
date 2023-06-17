@@ -1,4 +1,4 @@
-## X emulator won't work, or my controls are not working or any other issue.
+# X emulator won't work, or my controls are not working or any other issue.
 Try doing a reset for the Emulator that's giving you problems from Manager Emulators or just do a Quick Reset from Tools & Stuff. If this doesn't solve your issue continue reading
 
 # Asus ROG Ally Issues
@@ -28,5 +28,6 @@ Open CMD and run powershell. If it gives you an error you have to follow this in
 
 # Emulators Issues
 
-## My PS2 games won't launch and I have copied the bios!
+
+## My PS2 games won't launch and I have copied the bios
 Don't create subfolders on Emulation\bios, Emulation\bios\ps2\bios.bin won't work, but Emulation\bios\bios.bin will.
