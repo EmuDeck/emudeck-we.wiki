@@ -29,5 +29,6 @@ Open CMD and run powershell. If it gives you an error you have to follow this in
 # Emulators Issues
 
 
-## My PS2 games won't launch and I have copied the bios
+## My PS2 games won't launch and I have copied the bios
+
 Don't create subfolders on Emulation\bios, Emulation\bios\ps2\bios.bin won't work, but Emulation\bios\bios.bin will.
