@@ -1,4 +1,4 @@
-### Supported Emulators Status
+### Supported Emulators
 
 - [x] RetroArch
 - [x] Dolphin
