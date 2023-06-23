@@ -4,7 +4,7 @@ For instance:
 
 `Heavenly Sword`
 
-to
+should be renamed:
 
 `Heavenly Sword.ps3`
 
