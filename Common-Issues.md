@@ -13,7 +13,7 @@ All the emulators are configured so you can use them out of the box. No need to 
 It's a false positive from Windows Defender, you can ignore it safely.
 
 ## Windows can't open the EmuDeck installer, it wants to open it using the Windows Store.
-Download it again, this time don't use Edge :)
+Right click on the .exe -> Properties -> uncheck the Blocked checkbox
 
 ## Edge says this is not a known file and that might be dangerous
 Download it using other browser. ( We are working on a fix )
