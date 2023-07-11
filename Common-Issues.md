@@ -1,6 +1,18 @@
 # X emulator won't work, or my controls are not working or any other issue.
 Try doing a reset for the Emulator that's giving you problems from Manager Emulators or just do a Quick Reset from Tools & Stuff. If this doesn't solve your issue continue reading
 
+# 7zip and git are not being detected
+
+You need to have your Program Files directory on your C drive, if you don’t please wait until we update EmuDeck to be able to use 7zip from other drives.
+
+If you have it on your C drive, open Powershell and paste these commands:
+
+winget install -e --id Git.Git --accept-package-agreements --accept-source-agreements
+
+winget install -e --id 7zip.7zip --accept-package-agreements --accept-source-agreements
+
+
+
 # Asus ROG Ally Issues
 
 ## I have a ROG Ally, my controls don't work!
