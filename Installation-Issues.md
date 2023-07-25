@@ -1,6 +1,3 @@
-# I can't get a token
-Try getting it from https://token.emudeck.com
-
 # Windows says EmuDeck has the Wacatac.B!ml virus
 It's a false positive from Windows Defender, you can ignore it safely.
 
