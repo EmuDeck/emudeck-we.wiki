@@ -1,4 +1,4 @@
-# My Emulator controls don't work
+# My Emulator controls doesn't work
 ## Using EmulationStation
 Make sure you are launching EmulationStation from Steamand that the EmulationStation has one of our Steam Input Profiles active
 
