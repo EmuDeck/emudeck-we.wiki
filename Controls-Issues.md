@@ -1,4 +1,10 @@
 # My Emulator controls doesn't work
+
+## Do you have a Rog Ally?
+Make sure your controller is in gamepad mode
+
+![11E1109B-89FC-4818-B689-049C467CA0FA](https://github.com/EmuDeck/emudeck-we/assets/6368050/4fbc2899-2753-4f94-8829-dbb6aff13501)
+
 ## Using EmulationStation
 Make sure you are launching EmulationStation from Steamand that the EmulationStation has one of our Steam Input Profiles active
 
