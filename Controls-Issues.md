@@ -10,6 +10,8 @@ Make sure you are launching EmulationStation from Steamand that the EmulationSta
 
 ## Using Steam
 
+Make sure that the game entry has one of our Steam Input Profiles active
+
 ## Using the Emulator directly
 Make sure you are launching the Emulator from Steam and that the Emulator has one of our Steam Input Profiles active
 
