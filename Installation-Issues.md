@@ -22,7 +22,7 @@ If it doesn't give you an error then delete this folder: USERFOLDER/AppData/Roam
 Open CMD and run powershell. If it gives you an error you have to follow this instructions: https://confluence.atlassian.com/bamkb/powershell-is-not-recognized-as-an-internal-or-external-command-1095246216.html#:~:text=This%20is%20caused%20by%20the,%5CSystem32%5CWindowsPowerShell%5Cv1
 
 
-# 7zip and git are not being detected
+# 7zip and git are not being installed
 
 You need to have your Program Files directory on your C drive, if you don’t please wait until we update EmuDeck to be able to use 7zip from other drives.
 
