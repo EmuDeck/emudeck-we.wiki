@@ -1,4 +1,4 @@
-Welcome to the EmuDeck Windows Edition (EmuDeck WE) Wiki
+# Welcome to the EmuDeck Windows Edition (EmuDeck WE) Wiki
 
 Please follow this guide if you have any issues installing EmuDeck:
 
